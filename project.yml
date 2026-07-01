@@ -1,0 +1,61 @@
+name: Mirror
+options:
+  bundleIdPrefix: com.shimondeitel
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+  groupSortPosition: top
+settings:
+  base:
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    SWIFT_VERSION: "5.0"
+    DEVELOPMENT_TEAM: "W7Q885Q59C"
+    CODE_SIGN_STYLE: Automatic
+    IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+    TARGETED_DEVICE_FAMILY: "1"
+    ENABLE_USER_SCRIPT_SANDBOXING: "YES"
+targets:
+  Mirror:
+    type: application
+    platform: iOS
+    sources:
+      - path: Mirror
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.shimondeitel.mirror
+        TARGETED_DEVICE_FAMILY: "1"
+        INFOPLIST_FILE: Mirror/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        ENABLE_PREVIEWS: "YES"
+        GENERATE_INFOPLIST_FILE: "NO"
+  MirrorTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: MirrorTests
+      - path: Mirror.storekit
+    dependencies:
+      - target: Mirror
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.shimondeitel.mirror.tests
+        GENERATE_INFOPLIST_FILE: "YES"
+        TARGETED_DEVICE_FAMILY: "1"
+schemes:
+  Mirror:
+    build:
+      targets:
+        Mirror: all
+        MirrorTests: [test]
+    run:
+      config: Debug
+      storeKitConfiguration: Mirror.storekit
+    test:
+      config: Debug
+      storeKitConfiguration: Mirror.storekit
+      targets:
+        - MirrorTests
+    archive:
+      config: Release

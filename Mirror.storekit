@@ -1,0 +1,40 @@
+{
+  "appPolicies" : {
+    "eula" : "",
+    "policies" : [
+      {
+        "locale" : "en_US",
+        "policyText" : "",
+        "policyURL" : ""
+      }
+    ]
+  },
+  "identifier" : "MIRROR_STOREKIT_CONFIG",
+  "nonRenewingSubscriptions" : [],
+  "products" : [
+    {
+      "displayPrice" : "0.99",
+      "familyShareable" : true,
+      "internalID" : "mirror_pro_unlock_id",
+      "localizations" : [
+        {
+          "description" : "Save your reframes to a private journal and unlock every prompt category. One-time purchase.",
+          "displayName" : "Mirror Pro",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "mirror_pro_unlock",
+      "referenceName" : "Mirror Pro Unlock",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_failTransactionsEnabled" : false,
+    "_storeKitErrors" : []
+  },
+  "subscriptionGroups" : [],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}
